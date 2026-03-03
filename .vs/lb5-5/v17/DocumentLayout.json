@@ -1,0 +1,443 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Unity\\lb5-5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\questlogscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\questlogscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\questdoorscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\questdoorscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|e:\\unity\\lb5-5\\assets\\scripts\\questnpcscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\questnpcscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|e:\\unity\\lb5-5\\assets\\scripts\\newlogic\\timedoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\newlogic\\timedoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\leverscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\leverscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\lockeddoorscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\lockeddoorscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\heavydoorscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\heavydoorscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\questuiscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\questuiscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\quest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\quest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\trainernpcscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\trainernpcscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\infopanelscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\infopanelscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\keyscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\keyscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\key.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\key.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\stat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\stat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\doorwithouthandlescript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\doorwithouthandlescript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\interactorscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\interactorscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\iinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\iinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\simpledoorscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\simpledoorscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\intronpcscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\intronpcscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\dialoguepanelscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\dialoguepanelscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|E:\\Unity\\lb5-5\\assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B25BAC41-E1B4-B08B-ADE4-01A4A5D4BF41}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Unity\\lb5-5\\assets\\scripts\\playerstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\scripts\\playerstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Unity\\lb5-5\\assets\\scripts\\playerscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\scripts\\playerscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Unity\\lb5-5\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Unity\\lb5-5\\assets\\scripts\\playerrotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\scripts\\playerrotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TimeDoor.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\NewLogic\\TimeDoor.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NewLogic\\TimeDoor.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\NewLogic\\TimeDoor.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NewLogic\\TimeDoor.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:17:01.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuestNPCScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\QuestNPCScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\QuestNPCScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\QuestNPCScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\QuestNPCScript.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowCUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T18:44:15.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuestDoorScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\QuestDoorScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\QuestDoorScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\QuestDoorScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\QuestDoorScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T18:39:56.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuestLogScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\QuestLogScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\QuestLogScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\QuestLogScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\QuestLogScript.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T18:33:53.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HeavyDoorScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\HeavyDoorScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HeavyDoorScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\HeavyDoorScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HeavyDoorScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:31:24.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PlayerStats.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\PlayerStats.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerStats.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\PlayerStats.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerStats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:01:58.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LockedDoorScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\LockedDoorScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LockedDoorScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\LockedDoorScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LockedDoorScript.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T16:57:38.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InfoPanelScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\InfoPanelScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\InfoPanelScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\InfoPanelScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\InfoPanelScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T16:51:49.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LeverScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\LeverScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LeverScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\LeverScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LeverScript.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:43:46.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TrainerNPCScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\TrainerNPCScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TrainerNPCScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\TrainerNPCScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TrainerNPCScript.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwC0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:27:00.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Quest.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\Quest.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Quest.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\Quest.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Quest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T18:23:17.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KeyScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\KeyScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\KeyScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\KeyScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\KeyScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T16:46:59.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PlayerScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\PlayerScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\PlayerScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T16:44:41.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QuestUIScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\QuestUIScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\QuestUIScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\QuestUIScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\QuestUIScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T18:26:15.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Key.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\Key.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Key.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\Key.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Key.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T16:17:16.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\Inventory.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Inventory.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\Inventory.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Inventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T16:15:13.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Stat.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\Stat.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Stat.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\Stat.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Stat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T16:11:49.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DoorWithoutHandleScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\DoorWithoutHandleScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DoorWithoutHandleScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\DoorWithoutHandleScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DoorWithoutHandleScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:41:44.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SimpleDoorScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\SimpleDoorScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SimpleDoorScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\SimpleDoorScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SimpleDoorScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:41:06.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IntroNPCScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\IntroNPCScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\IntroNPCScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\IntroNPCScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\IntroNPCScript.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:31:20.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DialoguePanelScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\DialoguePanelScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DialoguePanelScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\DialoguePanelScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DialoguePanelScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:29:25.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InteractorScript.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\InteractorScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\InteractorScript.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\InteractorScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\InteractorScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:25:46.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IInteractable.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\IInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\IInteractable.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\IInteractable.cs",
+              "RelativeToolTip": "Assets\\Scripts\\IInteractable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:18:46.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CameraController.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\CameraController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraController.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\CameraController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CameraController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAgAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:18:34.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:05:09.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PlayerRotation.cs",
+              "DocumentMoniker": "E:\\Unity\\lb5-5\\Assets\\Scripts\\PlayerRotation.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerRotation.cs",
+              "ToolTip": "E:\\Unity\\lb5-5\\Assets\\Scripts\\PlayerRotation.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerRotation.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAvwBYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T11:57:32.591Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
